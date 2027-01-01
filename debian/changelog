@@ -1,3 +1,10 @@
+radxa-desktop-branding (0.2.12) noble; urgency=medium
+
+  [ github-actions[bot] ]
+  * chore: update about page version to 27.01
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Fri, 01 Jan 2027 05:36:24 +0000
+
 radxa-desktop-branding (0.2.11) noble; urgency=medium
 
   [ github-actions[bot] ]
